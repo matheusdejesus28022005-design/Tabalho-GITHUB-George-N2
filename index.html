@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alfa News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="home">
+    <div class="ticker">
+      <div class="container ticker-inner">
+        <span>Últimas notícias</span>
+        <p>Governo anuncia pacote de apoio para pequenos negócios • Copa regional movimenta economia local • IA ganha espaço em saúde e educação</p>
+      </div>
+    </div>
+
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <div class="brand-block">
+          <img class="brand-mark" src="assets/alfa-news-logo.svg" alt="Logo do jornal Alfa News" />
+          <div>
+            <p class="brand-name">Alfa News</p>
+            <small>Informação, campus e comunidade</small>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Menu principal">
+          <button class="nav-btn active" data-filter="all">Início</button>
+          <a href="categoria.html?categoria=brasil" class="nav-btn">Brasil</a>
+          <a href="categoria.html?categoria=mundo" class="nav-btn">Mundo</a>
+          <a href="categoria.html?categoria=economia" class="nav-btn">Economia</a>
+          <a href="categoria.html?categoria=politica" class="nav-btn">Política</a>
+          <a href="categoria.html?categoria=tecnologia" class="nav-btn">Tecnologia</a>
+          <a href="categoria.html?categoria=esportes" class="nav-btn">Esportes</a>
+          <a href="categoria.html?categoria=unialfa" class="nav-btn">UniAlfa</a>
+        </nav>
+
+      </div>
+    </header>
+
+    <main>
+      <section class="search-section container" id="search-section">
+        <div class="search-box">
+          <div class="search-field">
+            <label for="search-input">Buscar notícia</label>
+            <input id="search-input" type="text" placeholder="Digite um assunto ou palavra-chave" />
+          </div>
+          <div class="search-field">
+            <label for="category-select">Categoria</label>
+            <select id="category-select">
+              <option value="all">Todas as categorias</option>
+              <option value="brasil">Brasil</option>
+              <option value="mundo">Mundo</option>
+              <option value="economia">Economia</option>
+              <option value="politica">Política</option>
+              <option value="tecnologia">Tecnologia</option>
+              <option value="esportes">Esportes</option>
+              <option value="unialfa">UniAlfa</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero container">
+        <div class="hero-copy">
+          <span class="eyebrow">Acompanhamento diário</span>
+          <h1>As notícias que movem o país, em um só lugar.</h1>
+          <p>
+            Cobertura em tempo real sobre política, economia, tecnologia, esportes e o que mais importa para você.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" data-filter="all">Ver destaques</button>
+            <button class="secondary-btn" id="read-latest">Últimas notícias</button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>48K</strong>
+              <span>leitores</span>
+            </div>
+            <div>
+              <strong>120+</strong>
+              <span>reportagens</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>atualização</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-feature">
+          <span class="tag">Destaque</span>
+          <h2>Nova linha de ônibus elétrico entra em operação em São Paulo</h2>
+          <p>
+            A cidade começa a testar uma frota mais sustentável com redução de emissão e economia de combustível.
+          </p>
+          <div class="feature-meta">
+            <span>Brasil</span>
+            <span>Há 2h</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip container">
+        <div class="section-heading compact">
+          <h3>Em destaque</h3>
+        </div>
+        <div class="featured-grid" id="featured-grid"></div>
+      </section>
+
+      <section class="news-section container">
+        <div class="section-heading">
+          <h3>Últimas notícias</h3>
+          <a href="categoria.html?categoria=all">Ver tudo</a>
+        </div>
+
+        <div class="news-grid" id="news-grid"></div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <p class="brand-name">Alfa News</p>
+          <small>Seu portal de informação do dia a dia.</small>
+        </div>
+        <div class="footer-links">
+          <a href="#">Sobre</a>
+          <a href="#">Contato</a>
+          <a href="#">Política</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal hidden" id="article-modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-modal" id="close-modal" aria-label="Fechar artigo">×</button>
+        <span class="modal-tag" id="modal-tag">Brasil</span>
+        <h2 id="modal-title">Título do artigo</h2>
+        <p id="modal-text"></p>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

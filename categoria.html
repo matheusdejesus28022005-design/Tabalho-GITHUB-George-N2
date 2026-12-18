@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categoria | Alfa News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="category">
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <div class="brand-block">
+          <img class="brand-mark" src="assets/alfa-news-logo.svg" alt="Logo do jornal Alfa News" />
+          <div>
+            <p class="brand-name">Alfa News</p>
+            <small>Informação, campus e comunidade</small>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Menu principal">
+          <a href="index.html" class="nav-btn">Início</a>
+          <a href="categoria.html?categoria=brasil" class="nav-btn">Brasil</a>
+          <a href="categoria.html?categoria=mundo" class="nav-btn">Mundo</a>
+          <a href="categoria.html?categoria=economia" class="nav-btn">Economia</a>
+          <a href="categoria.html?categoria=politica" class="nav-btn">Política</a>
+          <a href="categoria.html?categoria=tecnologia" class="nav-btn">Tecnologia</a>
+          <a href="categoria.html?categoria=esportes" class="nav-btn">Esportes</a>
+          <a href="categoria.html?categoria=unialfa" class="nav-btn">UniAlfa</a>
+        </nav>
+
+      </div>
+    </header>
+
+    <main class="container page-shell">
+      <section class="page-header">
+        <span class="eyebrow">Categoria</span>
+        <h1 id="category-title">Todas as notícias</h1>
+        <p id="category-description">Veja o panorama completo das principais matérias e reportagens do dia.</p>
+      </section>
+
+      <section class="news-section">
+        <div class="news-grid" id="category-grid"></div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

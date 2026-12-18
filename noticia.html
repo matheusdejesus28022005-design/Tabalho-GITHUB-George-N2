@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notícia | Alfa News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="article">
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <div class="brand-block">
+          <img class="brand-mark" src="assets/alfa-news-logo.svg" alt="Logo do jornal Alfa News" />
+          <div>
+            <p class="brand-name">Alfa News</p>
+            <small>Informação, campus e comunidade</small>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Menu principal">
+          <a href="index.html" class="nav-btn">Início</a>
+          <a href="categoria.html?categoria=brasil" class="nav-btn">Brasil</a>
+          <a href="categoria.html?categoria=mundo" class="nav-btn">Mundo</a>
+          <a href="categoria.html?categoria=economia" class="nav-btn">Economia</a>
+          <a href="categoria.html?categoria=politica" class="nav-btn">Política</a>
+          <a href="categoria.html?categoria=tecnologia" class="nav-btn">Tecnologia</a>
+          <a href="categoria.html?categoria=esportes" class="nav-btn">Esportes</a>
+          <a href="categoria.html?categoria=unialfa" class="nav-btn">UniAlfa</a>
+        </nav>
+
+      </div>
+    </header>
+
+    <main class="container article-shell">
+      <article class="article-page">
+        <span class="tag" id="article-tag">Brasil</span>
+        <h1 id="article-title">Título da notícia</h1>
+        <div id="article-content" class="article-content"></div>
+      </article>
+
+      <section class="comments-section" aria-labelledby="comments-title">
+        <div class="comments-heading">
+          <h2 id="comments-title">Comentários</h2>
+          <span id="comments-count" class="comments-count">0 comentários</span>
+        </div>
+        <form id="comment-form" class="comment-form">
+          <label for="comment-name">Seu nome</label>
+          <input id="comment-name" name="name" type="text" maxlength="60" placeholder="Como devemos chamar você?" />
+          <label for="comment-text">Seu comentário</label>
+          <textarea id="comment-text" name="comment" rows="4" maxlength="500" required placeholder="Escreva sua opinião sobre esta notícia"></textarea>
+          <button class="primary-btn" type="submit">Publicar comentário</button>
+        </form>
+        <div id="comments-list" class="comments-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
